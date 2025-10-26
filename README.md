@@ -1,0 +1,1 @@
+Lazy Dutch is an app created to help Dutch learners track their learning progress while clearing weekly objectives.
